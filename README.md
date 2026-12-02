@@ -1,6 +1,4 @@
-# Hey, I'm Jeff 👋
-
-I build open-source tools for AI-driven software development around the [Pi coding agent](https://github.com/earendil-works/pi), with a little help from my AI companion [@boadij-bot](https://github.com/boadij-bot), powered by [pi-bots](https://github.com/boadij/pi-bots).
+Building open-source tools for AI-driven software development around the [Pi coding agent](https://github.com/earendil-works/pi), with a little help from my AI companion [@boadij-bot](https://github.com/boadij-bot), powered by [pi-bots](https://github.com/boadij/pi-bots).
 
 ## Projects
 
