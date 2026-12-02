@@ -1,16 +1,21 @@
-## Hi there 👋
+Building open-source tools for AI-driven software development around the [Pi coding agent](https://github.com/earendil-works/pi), with a little help from my AI companion [@boadij-bot](https://github.com/boadij-bot), powered by [pi-bots](https://github.com/boadij/pi-bots).
 
-<!--
-**boadij/boadij** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Projects
 
-Here are some ideas to get you started:
+| Project | Description |
+|---|---|
+| [pi-herdsman](https://github.com/boadij/pi-herdsman) | Asynchronous subagents and multi-agent project orchestration. Developed using itself. |
+| [pi-bots](https://github.com/boadij/pi-bots) | Turn Pi sessions into addressable bots. |
+| [pi-file](https://github.com/boadij/pi-file) | Turn text into shareable Markdown file context. |
+| [pi-session-inspector](https://github.com/boadij/pi-session-inspector) | Structured inspection of agent sessions and tool execution history. |
+| [pi-ref](https://github.com/boadij/pi-ref) | Modular context and skill files through local references. |
+| [pi-insert](https://github.com/boadij/pi-insert) | Interactively embed or reference large text inputs. |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Earlier projects
+
+Not actively maintained at the moment.
+
+| Project | Description |
+|---|---|
+| [pi-downshift](https://github.com/boadij/pi-downshift) | Reduce inference costs through context-aware model switching. |
+| [pi-killswitch](https://github.com/boadij/pi-killswitch) | Automatic context-budget enforcement. |
