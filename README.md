@@ -8,7 +8,6 @@ I build open-source tools for AI-driven software development around the [Pi codi
 |---|---|
 | [pi-herdsman](https://github.com/boadij/pi-herdsman) | Multi-agent orchestration for parallel software development. Developed using itself. |
 | [pi-bots](https://github.com/boadij/pi-bots) | Bot integrations for Pi agents. |
-| [pi-operator](https://github.com/boadij/pi-operator) | Agent supervision through separate conversations. |
 | [pi-downshift](https://github.com/boadij/pi-downshift) | Context-aware model switching. |
 | [pi-killswitch](https://github.com/boadij/pi-killswitch) | Context-budget enforcement. |
 | [pi-session-inspector](https://github.com/boadij/pi-session-inspector) | Structured session inspection. |
