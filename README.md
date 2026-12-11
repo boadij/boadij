@@ -2,20 +2,24 @@ Building open-source tools for AI-driven software development around the [Pi cod
 
 ## Projects
 
-| Project | Description |
-|---|---|
-| [pi-herdsman](https://github.com/boadij/pi-herdsman) | Asynchronous subagents and multi-agent project orchestration. Developed using itself. |
-| [pi-bots](https://github.com/boadij/pi-bots) | Turn Pi sessions into addressable bots. |
-| [pi-file](https://github.com/boadij/pi-file) | Turn text into shareable Markdown file context. |
-| [pi-session-inspector](https://github.com/boadij/pi-session-inspector) | Structured inspection of agent sessions and tool execution history. |
-| [pi-ref](https://github.com/boadij/pi-ref) | Modular context and skill files through local references. |
-| [pi-insert](https://github.com/boadij/pi-insert) | Interactively embed or reference large text inputs. |
+<!-- BEGIN PI PROJECTS -->
 
-## Earlier projects
+**9 projects · 263 GitHub stars**
 
-Not actively maintained at the moment.
+| Project | Description | Type | Stars | Status |
+| --- | --- | --- | ---: | --- |
+| [pi-herdsman](https://github.com/boadij/pi-herdsman) | Asynchronous Pi subagents and agent fleet orchestration for parallel coding agents with nested delegation, background work, and supervision in herdr. | extension, skill | 254 |  |
+| [pi-bots](https://github.com/boadij/pi-bots) | Turn any Pi session into an addressable bot. | extension | 6 |  |
+| [pi-file](https://github.com/boadij/pi-file) | Create temporary Markdown files from Pi command text and embed them in the input editor. | extension | 3 |  |
+| [pi-downshift](https://github.com/boadij/pi-downshift) | Start premium. Finish cheap. Downshift cuts long Pi Coding Agent session costs by switching from your premium model to an economy model when context gets expensive. | extension | 0 | inactive |
+| [pi-insert](https://github.com/boadij/pi-insert) | Paste large text into Pi as temporary files with Embed/Reference control and optional labels. | extension | 0 |  |
+| [pi-killswitch](https://github.com/boadij/pi-killswitch) | Keep Pi runs controlled with automatic context-budget wrap-up and kill thresholds. | extension | 0 | inactive |
+| [pi-operator](https://github.com/boadij/pi-operator) | A separate, attached conversation for a busy Pi session | extension | 0 |  |
+| [pi-ref](https://github.com/boadij/pi-ref) | Expand local file references in Pi context and skill files. | extension | 0 |  |
+| [pi-session-inspector](https://github.com/boadij/pi-session-inspector) | Branch-aware, bounded Pi session inspection tool | extension | 0 |  |
 
-| Project | Description |
-|---|---|
-| [pi-downshift](https://github.com/boadij/pi-downshift) | Reduce inference costs through context-aware model switching. |
-| [pi-killswitch](https://github.com/boadij/pi-killswitch) | Automatic context-budget enforcement. |
+Last verified: 2026-12-11 (UTC).
+
+<!-- END PI PROJECTS -->
+
+[Explore the Pi ecosystem, skills and project conventions](https://github.com/boadij/pi).
